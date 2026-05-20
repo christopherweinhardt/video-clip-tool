@@ -1,0 +1,28 @@
+# Copy this file to config.yaml and edit the paths below.
+#
+# macOS example:   video_root: /Users/yourname/Documents/Videos
+# Windows example: video_root: D:/Videos
+#                  use_coreml: false   (required on Windows)
+
+video_root: /path/to/your/video/folders
+database_path: data/index.db
+
+# Indexing
+sample_fps: 1.0
+index_version: 1
+min_detector_score: 0.5
+pick_largest_face: true
+
+# Matching
+match_threshold: 0.45
+hysteresis_delta: 0.05
+padding_sec: 3.0
+gap_merge_sec: 2.5
+min_segment_sec: 1.0
+
+# Inference: set true on Mac (Apple Silicon). Must be false on Windows.
+use_coreml: true
+
+# Export
+output_dir: data/clips
+reencode: false
